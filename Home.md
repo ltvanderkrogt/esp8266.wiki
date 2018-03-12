@@ -1,10 +1,10 @@
 Welcome to the esp8266 wiki!
 Here you will find my projects. 
 
-Connect FTDI to board
-GND = GND <B> 
-RXD = RXD <B>
-TXD = TXD <B>
+Connect FTDI to board<Br>
+GND = GND <Br> 
+RXD = RXD <Br>
+TXD = TXD <Br>
 
 Develop board
 ![Program & run mode](https://github.com/ltvanderkrogt/esp8266/blob/master/IMG_9346.jpg)
